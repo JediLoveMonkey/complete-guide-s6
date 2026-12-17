@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { NewTicketComponent } from './new-ticket/new-ticket.component';
 
 @Component({
-  imports: [],
+  imports: [NewTicketComponent],
   selector: 'app-tickets',
   templateUrl: './tickets.component.html',
 })

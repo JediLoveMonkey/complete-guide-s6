@@ -19,7 +19,7 @@ describe('TicketsComponent', () => {
     expect(fixture.componentInstance).toBeTruthy();
   });
 
-  it('should show the placeholder text', () => {
-    expect(element.querySelector('#status')?.textContent?.trim()).toBe('Todo...');
+  it('should render the new ticket form', () => {
+    expect(element.querySelector('#new-ticket app-new-ticket form')).toBeTruthy();
   });
 });
