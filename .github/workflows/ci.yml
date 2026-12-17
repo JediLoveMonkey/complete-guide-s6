@@ -1,4 +1,4 @@
-name: CI
+name: Tests
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 jobs:
-  test-and-build:
+  test:
     runs-on: ubuntu-latest
 
     steps:
@@ -34,11 +34,8 @@ jobs:
           path: coverage/
           if-no-files-found: ignore
 
-      - name: Build
-        run: npm run build
-
   coverage-badge:
-    needs: test-and-build
+    needs: test
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
