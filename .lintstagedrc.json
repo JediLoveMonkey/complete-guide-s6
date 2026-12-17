@@ -1,3 +1,4 @@
 {
-  "*.{ts,html}": "eslint --max-warnings=0"
+  "*.{ts,html}": "eslint --max-warnings=0",
+  "*": "prettier --check --ignore-unknown"
 }
