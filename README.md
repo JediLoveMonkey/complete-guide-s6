@@ -1,6 +1,7 @@
 # CompleteGuideS6
 
 [![CI](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/ci.yml/badge.svg)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/ci.yml)
+[![Lint](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/lint.yml/badge.svg)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/lint.yml)
 [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/JediLoveMonkey/complete-guide-s6/badges/coverage.json)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/ci.yml)
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
