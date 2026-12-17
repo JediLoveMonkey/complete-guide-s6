@@ -5,7 +5,7 @@ import { ButtonComponent } from './button.component';
 @Component({
   imports: [ButtonComponent],
   selector: 'app-test-host',
-  template: `<app-button icon="→">Save</app-button>`,
+  template: `<button appButton icon="→">Save</button>`,
 })
 class TestHostComponent {}
 

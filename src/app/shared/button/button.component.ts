@@ -2,7 +2,7 @@ import { Component, input } from '@angular/core';
 
 @Component({
   imports: [],
-  selector: 'app-button',
+  selector: 'button[appButton]',
   templateUrl: './button.component.html',
 })
 export class ButtonComponent {
