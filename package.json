@@ -11,7 +11,8 @@
     "prepare": "husky",
     "test:ci": "ng test --watch=false",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test:coverage": "ng test --watch=false --coverage"
   },
   "private": true,
   "packageManager": "npm@11.12.1",
@@ -30,6 +31,7 @@
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.0",
     "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "angular-eslint": "22.8.0",
     "eslint": "^10.14.0",
     "husky": "^9.1.7",
