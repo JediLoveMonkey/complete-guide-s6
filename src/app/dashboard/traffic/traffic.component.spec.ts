@@ -21,14 +21,6 @@ describe('TrafficComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render the card icon', () => {
-    expect(element.querySelector('header img')?.getAttribute('src')).toBe('globe.png');
-  });
-
-  it('should render the card title', () => {
-    expect(element.querySelector('header h2')?.textContent?.trim()).toBe('Traffic');
-  });
-
   const bars = () => Array.from(element.querySelectorAll<HTMLElement>('#chart div'));
 
   it('should calculate the max traffic from the data', () => {

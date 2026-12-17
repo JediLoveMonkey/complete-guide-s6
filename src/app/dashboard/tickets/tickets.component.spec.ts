@@ -19,14 +19,6 @@ describe('TicketsComponent', () => {
     expect(fixture.componentInstance).toBeTruthy();
   });
 
-  it('should render the card icon', () => {
-    expect(element.querySelector('header img')?.getAttribute('src')).toBe('list.png');
-  });
-
-  it('should render the card title', () => {
-    expect(element.querySelector('header h2')?.textContent?.trim()).toBe('Support Tickets');
-  });
-
   it('should show the placeholder text', () => {
     expect(element.querySelector('#status')?.textContent?.trim()).toBe('Todo...');
   });

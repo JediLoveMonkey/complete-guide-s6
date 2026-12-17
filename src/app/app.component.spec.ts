@@ -30,15 +30,17 @@ describe('AppComponent', () => {
     expect(element.querySelector('app-header')).toBeTruthy();
   });
 
-  it('should render the server status', () => {
-    expect(element.querySelector('.dashboard-item app-server-status')).toBeTruthy();
+  it('should render the dashboard item images', () => {
+    const images = Array.from(element.querySelectorAll('.dashboard-item header img')).map((img) =>
+      img.getAttribute('src'),
+    );
+    expect(images).toEqual(['status.png', 'globe.png', 'list.png']);
   });
 
-  it('should render the traffic chart', () => {
-    expect(element.querySelector('.dashboard-item app-traffic')).toBeTruthy();
-  });
-
-  it('should render the support tickets', () => {
-    expect(element.querySelector('.dashboard-item app-tickets')).toBeTruthy();
+  it('should render each component inside its own dashboard item', () => {
+    const content = Array.from(element.querySelectorAll('.dashboard-item')).map((item) =>
+      item.querySelector('article > header + *')?.tagName.toLowerCase(),
+    );
+    expect(content).toEqual(['app-server-status', 'app-traffic', 'app-tickets']);
   });
 });

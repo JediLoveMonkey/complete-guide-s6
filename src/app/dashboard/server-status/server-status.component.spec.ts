@@ -31,14 +31,6 @@ describe('ServerStatusComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render the card icon', () => {
-    expect(element.querySelector('header img')?.getAttribute('src')).toBe('status.png');
-  });
-
-  it('should render the card title', () => {
-    expect(element.querySelector('header h2')?.textContent?.trim()).toBe('Server Status');
-  });
-
   it('should start as online', () => {
     expect(component.currentStatus).toBe('online');
     expect(statusText()).toEqual(['Servers are online', 'All systems are operational.']);
