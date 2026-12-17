@@ -2,6 +2,7 @@
 
 [![Tests](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/ci.yml/badge.svg)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/ci.yml)
 [![Lint](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/lint.yml/badge.svg)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/lint.yml)
+[![Prettier](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/prettier.yml/badge.svg)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/prettier.yml)
 [![Build](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/build.yml/badge.svg)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/build.yml)
 [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/JediLoveMonkey/complete-guide-s6/badges/coverage.json)](https://github.com/JediLoveMonkey/complete-guide-s6/actions/workflows/ci.yml)
 
